@@ -1,4 +1,4 @@
-MODÉLISATION CONCEPTUELLE 
+Modèle conceptuel 
 =========================
 Le modèle conceptuel des données de l'application est réalisé avec la méthode [MERISE](https://fr.wikipedia.org/wiki/Merise_(informatique)) 
 
