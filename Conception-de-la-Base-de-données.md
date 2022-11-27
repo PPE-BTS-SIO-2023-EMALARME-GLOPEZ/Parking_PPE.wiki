@@ -6,7 +6,8 @@ Le modèle conceptuel des données de l'application est réalisé avec la métho
 
 Modèle logique de données relationnelles (MLDR)
 ========================================
-**PLACE** (<ins>Num_P</ins>, Statut_P)<br>
-**RESERVATION** (<ins>Num_R</ins>, Date_Expiration, Statut_R, _#Num_U_, _#Num_P_)<br>
-**UTILISATEUR** (<ins>Num_U</ins>, Nom, Prénom, Statut_U)
+Le schema relationnel obtenu est le suivant :
+> **PLACE** (<ins>Num_P</ins>, Statut_P)<br>
+> **RESERVATION** (<ins>Num_R</ins>, Date_Expiration, Statut_R, _#Num_U_, _#Num_P_)<br>
+> **UTILISATEUR** (<ins>Num_U</ins>, Nom, Prénom, Statut_U)
 
