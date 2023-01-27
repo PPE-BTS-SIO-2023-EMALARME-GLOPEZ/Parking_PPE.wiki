@@ -2,11 +2,11 @@ Modèle conceptuel de données (MCD)
 =========================
 Le modèle conceptuel des données de l'application est réalisé avec la méthode [MERISE](https://fr.wikipedia.org/wiki/Merise_(informatique)) 
 
-![Parking](https://user-images.githubusercontent.com/91618272/214000649-6ce48c92-e1a4-461d-96b1-08f127251a1e.svg)
+![MCD_Parking_v3](https://user-images.githubusercontent.com/91618272/215092887-00ef6d94-b149-456c-bd61-0962384cbefd.svg)
 
 Modèle logique de données relationnelles (MLDR)
 ========================================
 Le schema relationnel obtenu est le suivant :
-* Place (num_place, est_occupee)
-* Reservation (id_reservation, date_fin_reservation, statut_reservation, num_liste_attente, #num_place)
-* Utilisateur (id_utilisateur, nom_utilisateur, prenom_utilisateur, est_admin, #id_reservation)
+* **Places** (<ins>num_place</ins>, est_occupee)<br>
+* **Reservations** (<ins>id_reservation</ins>, date_fin_reservation, statut_reservation, _#id_utilisateur_, num_liste_attente, _#num_place_)<br>
+* **Utilisateurs** (<ins>id_utilisateur</ins>, nom_utilisateur, prenom_utilisateur, est_admin, , _#id_reservation_)
